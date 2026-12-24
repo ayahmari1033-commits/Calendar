@@ -1,0 +1,99 @@
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  margin: 0 auto;
+  text-align: center;
+}
+
+.calendar-weekday {
+  font-weight: bold;
+  padding: 8px 0;
+}
+
+.calendar-cell {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: stretch;
+  text-align: left;
+  min-height: 110px;
+  min-width: 100px;
+  padding: 3px;
+  border: 2px solid;
+  border-radius: 9px;
+  background-color: transparent;
+}
+
+.calendar-cell-empty {
+  border: none;
+}
+
+.calendar-cell-today {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: stretch;
+  background-color: #3b2c45;
+  color: white;
+  font-weight: bold;
+  border:2px solid;
+  border-radius: 9px;
+}
+
+.date-number {
+  text-align: center;
+  font-size: 12px;
+  margin: 4px 0 8px 0;
+  padding-bottom: 0;
+}
+
+.event-badge {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-top: 3px;
+}
+
+.event-manager {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 350px;
+  height: 100vh;
+  border: 2px solid aliceblue;
+  border-radius: 10px;
+  background-color: #3b2c45;
+  padding-top: 24px; 
+}
+
+.event-label {
+  font-size: 25px;
+}
+
+.event-label input {
+  margin-left: 12px;
+  padding: 6px;
+}
+
+.exit-button {
+  position: absolute;
+  top: 10px;
+  right: 16px;
+}
+
+.add-event {
+  display: block;
+  margin: 30px auto 0;
+  border-radius: 5px;
+  
+}
+
+.customize-label input {
+  margin-top: 80px;
+  margin-left: 12px;
+  width: 12vh;
+  height: 6vh;
+  background-color: transparent;
+  border-color: transparent;
+  display: inline-block;
+}
